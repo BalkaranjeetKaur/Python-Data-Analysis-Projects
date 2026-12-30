@@ -14,8 +14,8 @@ A Python analysis of Airbnb listings in London. It finds what drives the price o
 
 All the code is in [`analysis.ipynb`](analysis.ipynb).
 
-![Map of listings by price](images/map.png)
-![Most expensive areas](images/most_expensive_areas.png)
+![Map of listings by price](Images/map.png)
+![Most expensive areas](Images/most_expensive_areas.png)
 
 ## Key findings
 
